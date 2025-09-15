@@ -1,0 +1,252 @@
+{
+  "new_users": [
+    {
+      "month": "2024-01",
+      "new_users": 3087
+    },
+    {
+      "month": "2024-02",
+      "new_users": 3202
+    },
+    {
+      "month": "2024-03",
+      "new_users": 2836
+    },
+    {
+      "month": "2024-04",
+      "new_users": 4157
+    },
+    {
+      "month": "2024-05",
+      "new_users": 3943
+    },
+    {
+      "month": "2024-06",
+      "new_users": 2358
+    },
+    {
+      "month": "2024-07",
+      "new_users": 4702
+    },
+    {
+      "month": "2024-08",
+      "new_users": 4434
+    },
+    {
+      "month": "2024-09",
+      "new_users": 4593
+    },
+    {
+      "month": "2024-10",
+      "new_users": 2145
+    },
+    {
+      "month": "2024-11",
+      "new_users": 4503
+    },
+    {
+      "month": "2024-12",
+      "new_users": 4792
+    }
+  ],
+  "active_users": [
+    {
+      "month": "2024-01",
+      "active_users": 1868
+    },
+    {
+      "month": "2024-02",
+      "active_users": 2798
+    },
+    {
+      "month": "2024-03",
+      "active_users": 2754
+    },
+    {
+      "month": "2024-04",
+      "active_users": 1010
+    },
+    {
+      "month": "2024-05",
+      "active_users": 2332
+    },
+    {
+      "month": "2024-06",
+      "active_users": 1524
+    },
+    {
+      "month": "2024-07",
+      "active_users": 2281
+    },
+    {
+      "month": "2024-08",
+      "active_users": 1466
+    },
+    {
+      "month": "2024-09",
+      "active_users": 1907
+    },
+    {
+      "month": "2024-10",
+      "active_users": 2056
+    },
+    {
+      "month": "2024-11",
+      "active_users": 1264
+    },
+    {
+      "month": "2024-12",
+      "active_users": 2489
+    }
+  ],
+  "return_rate": [
+    {
+      "month": "2024-01",
+      "return_rate": 4.3
+    },
+    {
+      "month": "2024-02",
+      "return_rate": 4.3
+    },
+    {
+      "month": "2024-03",
+      "return_rate": 4.4
+    },
+    {
+      "month": "2024-04",
+      "return_rate": 3.6
+    },
+    {
+      "month": "2024-05",
+      "return_rate": 4.6
+    },
+    {
+      "month": "2024-06",
+      "return_rate": 3
+    },
+    {
+      "month": "2024-07",
+      "return_rate": 3.4
+    },
+    {
+      "month": "2024-08",
+      "return_rate": 5.9
+    },
+    {
+      "month": "2024-09",
+      "return_rate": 6.9
+    },
+    {
+      "month": "2024-10",
+      "return_rate": 5.2
+    },
+    {
+      "month": "2024-11",
+      "return_rate": 4.7
+    },
+    {
+      "month": "2024-12",
+      "return_rate": 3.8
+    }
+  ],
+  "conversion_rate": [
+    {
+      "month": "2024-01",
+      "conversion_rate": 2.4
+    },
+    {
+      "month": "2024-02",
+      "conversion_rate": 2.3
+    },
+    {
+      "month": "2024-03",
+      "conversion_rate": 3
+    },
+    {
+      "month": "2024-04",
+      "conversion_rate": 1.7
+    },
+    {
+      "month": "2024-05",
+      "conversion_rate": 1.6
+    },
+    {
+      "month": "2024-06",
+      "conversion_rate": 1.5
+    },
+    {
+      "month": "2024-07",
+      "conversion_rate": 2
+    },
+    {
+      "month": "2024-08",
+      "conversion_rate": 1.8
+    },
+    {
+      "month": "2024-09",
+      "conversion_rate": 2.7
+    },
+    {
+      "month": "2024-10",
+      "conversion_rate": 2.7
+    },
+    {
+      "month": "2024-11",
+      "conversion_rate": 2.9
+    },
+    {
+      "month": "2024-12",
+      "conversion_rate": 2.4
+    }
+  ],
+  "revenue": [
+    {
+      "month": "2024-01",
+      "revenue": 115953
+    },
+    {
+      "month": "2024-02",
+      "revenue": 111000
+    },
+    {
+      "month": "2024-03",
+      "revenue": 148839
+    },
+    {
+      "month": "2024-04",
+      "revenue": 94000
+    },
+    {
+      "month": "2024-05",
+      "revenue": 154452
+    },
+    {
+      "month": "2024-06",
+      "revenue": 130880
+    },
+    {
+      "month": "2024-07",
+      "revenue": 133061
+    },
+    {
+      "month": "2024-08",
+      "revenue": 129018
+    },
+    {
+      "month": "2024-09",
+      "revenue": 134669
+    },
+    {
+      "month": "2024-10",
+      "revenue": 129012
+    },
+    {
+      "month": "2024-11",
+      "revenue": 156373
+    },
+    {
+      "month": "2024-12",
+      "revenue": 113555
+    }
+  ]
+}
