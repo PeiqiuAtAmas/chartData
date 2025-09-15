@@ -1,0 +1,52 @@
+{
+  "data": [
+    {
+      "month": "2024-01",
+      "new_users": 4319
+    },
+    {
+      "month": "2024-02",
+      "new_users": 2104
+    },
+    {
+      "month": "2024-03",
+      "new_users": 3944
+    },
+    {
+      "month": "2024-04",
+      "new_users": 4454
+    },
+    {
+      "month": "2024-05",
+      "new_users": 4030
+    },
+    {
+      "month": "2024-06",
+      "new_users": 2300
+    },
+    {
+      "month": "2024-07",
+      "new_users": 3187
+    },
+    {
+      "month": "2024-08",
+      "new_users": 3594
+    },
+    {
+      "month": "2024-09",
+      "new_users": 4170
+    },
+    {
+      "month": "2024-10",
+      "new_users": 2101
+    },
+    {
+      "month": "2024-11",
+      "new_users": 2276
+    },
+    {
+      "month": "2024-12",
+      "new_users": 4192
+    }
+  ]
+}

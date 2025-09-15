@@ -1,0 +1,52 @@
+{
+  "data": [
+    {
+      "month": "2024-01",
+      "conversion_rate": 1.8
+    },
+    {
+      "month": "2024-02",
+      "conversion_rate": 2.3
+    },
+    {
+      "month": "2024-03",
+      "conversion_rate": 2.2
+    },
+    {
+      "month": "2024-04",
+      "conversion_rate": 3.3
+    },
+    {
+      "month": "2024-05",
+      "conversion_rate": 1.8
+    },
+    {
+      "month": "2024-06",
+      "conversion_rate": 3.1
+    },
+    {
+      "month": "2024-07",
+      "conversion_rate": 3
+    },
+    {
+      "month": "2024-08",
+      "conversion_rate": 1.6
+    },
+    {
+      "month": "2024-09",
+      "conversion_rate": 2.3
+    },
+    {
+      "month": "2024-10",
+      "conversion_rate": 2.2
+    },
+    {
+      "month": "2024-11",
+      "conversion_rate": 1.6
+    },
+    {
+      "month": "2024-12",
+      "conversion_rate": 2.7
+    }
+  ]
+}

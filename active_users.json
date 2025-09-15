@@ -1,0 +1,52 @@
+{
+  "data": [
+    {
+      "month": "2024-01",
+      "active_users": 2879
+    },
+    {
+      "month": "2024-02",
+      "active_users": 1754
+    },
+    {
+      "month": "2024-03",
+      "active_users": 1733
+    },
+    {
+      "month": "2024-04",
+      "active_users": 2981
+    },
+    {
+      "month": "2024-05",
+      "active_users": 1029
+    },
+    {
+      "month": "2024-06",
+      "active_users": 2697
+    },
+    {
+      "month": "2024-07",
+      "active_users": 1240
+    },
+    {
+      "month": "2024-08",
+      "active_users": 2351
+    },
+    {
+      "month": "2024-09",
+      "active_users": 2051
+    },
+    {
+      "month": "2024-10",
+      "active_users": 1222
+    },
+    {
+      "month": "2024-11",
+      "active_users": 2119
+    },
+    {
+      "month": "2024-12",
+      "active_users": 2794
+    }
+  ]
+}
